@@ -6,3 +6,9 @@ __pycache__/
 ~$*
 data/processed/
 results/
+
+# projekat2: veliki fajlovi HDFS skupa (preuzimaju se sa Kaggle-a, vidi README)
+projekat2/data/raw/HDFS.log
+projekat2/data/raw/preprocessed/Event_traces.csv
+projekat2/data/raw/preprocessed/Event_occurrence_matrix.csv
+projekat2/data/raw/preprocessed/HDFS.npz
